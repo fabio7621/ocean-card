@@ -1,0 +1,20 @@
+{
+  "name": "ocean-star-rally",
+  "private": true,
+  "version": "1.0.0",
+  "description": "海洋明星集章趣",
+  "scripts": {
+    "assets": "node scripts/prepare.cjs",
+    "cards": "node scripts/print-cards.cjs",
+    "build": "mkdir -p dist && rm -f dist/ocean-card-site.zip && zip -qr dist/ocean-card-site.zip index.html css js assets -x '*.DS_Store'",
+    "test:recognition": "node tests/test-tracker.cjs --cards assets/art/lagoon.webp assets/art/title.webp",
+    "test:camera": "node tests/test-camera.cjs",
+    "test:flow": "node tests/test-flow.cjs",
+    "test": "npm run test:recognition && npm run test:camera && npm run test:flow"
+  },
+  "devDependencies": {
+    "@fontsource/line-seed-tw": "5.2.1",
+    "playwright": "1.66.1",
+    "subset-font": "2.10.0"
+  }
+}

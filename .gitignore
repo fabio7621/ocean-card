@@ -1,0 +1,19 @@
+# 套件（npm install 產生）
+node_modules/
+
+# 打包結果（npm run build 產生）
+dist/
+
+# 記錄檔
+*.log
+
+# 環境變數
+.env
+.env.*
+!.env.example
+
+# 系統與編輯器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

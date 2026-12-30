@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#221b78">
+  <title>海洋明星集章趣｜海生館探險</title>
+  <link rel="icon" href="assets/items/beluga.webp">
+  <link rel="preload" as="image" href="assets/art/lagoon.webp">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sweep.css">
+  <script defer src="js/tracker.js"></script>
+  <script defer src="js/sweep.js"></script>
+  <script defer src="js/scanner.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M11.5 4 6 8.3H3q-1 0-1 1v5.4q0 1 1 1h3l5.5 4.3Z" fill="currentColor"/><path d="M15.8 8a6 6 0 0 1 0 8M18.8 4.6a10.1 10.1 0 0 1 0 14.8"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M11.5 4 6 8.3H3q-1 0-1 1v5.4q0 1 1 1h3l5.5 4.3Z" fill="currentColor"/><path d="m16 9 6 6m0-6-6 6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M9 9a3.1 3 0 1 1 4.8 2.6c-1.5.9-1.8 1.2-1.8 2.5M12 17.2v.1" stroke-width="2.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6 18 18 M6 18 18 6" stroke-width="2.8"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 32 32"><path d="M3 10V6q0-3 3-3h4m12 0h4q3 0 3 3v4m0 12v4q0 3-3 3h-4m-12 0H6q-3 0-3-3v-4" stroke-width="2.6"/><path d="M9 11h3l1.7-2.5h4.6L20 11h3c1.2 0 2 1.1 2 2.1v8c0 1-.8 1.9-2 1.9H9c-1.2 0-2-.9-2-1.9v-8c0-1 .8-2.1 2-2.1Z" fill="currentColor"/><circle cx="16" cy="16.8" r="3.6" fill="var(--accent)" stroke="none"/></symbol>
+    <symbol id="i-deck" viewBox="0 0 24 24"><path d="M8 6.2V5a2.5 2.5 0 0 1 2.5-2.5h8A2.5 2.5 0 0 1 21 5v10a2.5 2.5 0 0 1-2.5 2.5h-1"/><g transform="rotate(-13 9 14)"><rect x="3.5" y="7" width="11" height="14" rx="2.1"/><path d="m9 11 .9 2.1 2.1.9-2.1.9L9 17l-.9-2.1L6 14l2.1-.9z" fill="currentColor" stroke-width="1.3"/></g></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M8 5.5h8c3.5 0 4.7 1.9 5.4 5.2l1 5.6c.5 3.2-2.7 4.3-4.6 2.2l-2.3-2.6h-7l-2.3 2.6c-1.9 2.1-5.1 1-4.6-2.2l1-5.6C3.3 7.4 4.5 5.5 8 5.5Z"/><path d="M5.9 11h4M7.9 9v4M15 12v.1M17.8 9.9v.1" stroke-width="2.3"/></symbol>
+    <symbol id="i-album" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m3 17 5-4 3 3 5-6 5 6"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" stroke-width="2.8"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="2" y="8.5" width="20" height="4.5" rx="1.4"/><path d="M4 13v7q0 1 1 1h14q1 0 1-1v-7m-8 8V8.5C1.2 8.5 5.7-4 12 8.5c6.3-12.5 10.8 0 0 0Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11" stroke-width="3.4"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3 10a9.1 9.1 0 1 1 1.6 7M3 4v6h6"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 32 32"><path d="M11 18V6a2.2 2.2 0 0 1 4.4 0v8a2.2 2.2 0 0 1 4.4-.3V15a2.2 2.2 0 0 1 4.4.2v1.4a2.2 2.2 0 0 1 4.4.6v5c0 5-3 8-8 8h-3.3c-3.1 0-5-1.2-7.5-4.5l-5-6.2c-1.8-2.8 1.2-5.3 3.4-3.7l2.8 2.6Z"/></symbol>
+  </svg>
+  <main id="home">
+    <div class="ocean" aria-hidden="true"><div class="water"></div><div id="bubbles"></div></div>
+    <h1><img src="assets/art/title.webp" alt="海洋明星集章趣！" width="1450" height="606"></h1>
+    <nav class="toolbar" aria-label="設定和說明">
+      <button type="button" class="round" id="sound" aria-label="音效" aria-pressed="true"><svg class="icon"><use href="#i-sound"/></svg></button>
+      <button type="button" id="help"><svg class="icon"><use href="#i-help"/></svg>玩法說明</button>
+    </nav>
+    <section class="passport" aria-labelledby="pass-title">
+      <div class="paper">
+        <div class="pass-top">
+          <header class="pass-heading">
+            <h2 id="pass-title"><span id="pass-name">我的集章卡</span></h2>
+            <span class="count" aria-live="polite"><b id="score">0</b><i>/</i>6</span>
+          </header>
+          <p id="guidance">掃描館內圖卡，集滿 6 枚印章換好禮！</p>
+          <div class="route">
+            <svg class="trail" viewBox="0 0 600 430" aria-hidden="true" fill="none" preserveAspectRatio="none">
+              <path d="M88 112C132 25 243 89 303 76S442 13 489 85C521 129 474 184 409 198C299 221 177 175 93 244C8 316 129 380 252 318S450 275 516 319" stroke="#74edf8" stroke-width="3.5" stroke-dasharray="4 12" stroke-linecap="round"/>
+              <path d="m197 65 12 6-13 4 3-5zm145 147-17-5 15-8-3 7zm43 66 15 2-12 10 2-6z" fill="#74edf8" stroke="#74edf8" stroke-linejoin="round" stroke-width="4"/>
+              <g fill="#fff426"><path d="M28 3Q31 29 49 30Q30 33 28 58Q25 33 7 30Q25 28 28 3M561 197q2 21 18 23-17 1-18 24-3-23-19-24 16-3 19-23M220 335q0 16 12 17-11 1-12 16-2-15-13-16 11-1 13-17"/></g>
+              <path fill="#fff" d="M45 52q1 11 10 12-9 1-10 13-1-12-11-13 10-1 11-12M539 232q1 13 10 14-9 1-10 14-1-13-10-14 9-1 10-14"/>
+            </svg>
+            <ol id="grid" aria-label="動物印章"></ol>
+          </div>
+        </div>
+        <div class="pass-base">
+          <button type="button" id="action" class="primary"></button>
+          <button type="button" id="ticket" hidden></button>
+          <div class="foot">
+            <button type="button" id="deck"><svg class="icon"><use href="#i-deck"/></svg>查看圖卡</button>
+            <button type="button" id="extra"></button>
+          </div>
+        </div>
+      </div>
+      <p id="warning" role="status" hidden>無法儲存紀錄，關閉分頁後進度可能會消失。</p>
+    </section>
+  </main>
+
+  <dialog id="scanner" aria-labelledby="scan-title">
+    <div id="scenery"></div>
+    <video id="camera" autoplay playsinline muted></video>
+    <img id="photo" alt="" hidden>
+    <div id="scan-tint"></div>
+    <header class="scan-bar">
+      <button class="round" id="stop" aria-label="關閉掃描"><svg class="icon"><use href="#i-close"/></svg></button>
+      <h2 id="scan-title">掃描圖卡</h2>
+      <span id="scan-count"></span>
+    </header>
+    <div id="finder" hidden><i></i><i></i><i></i><i></i><b></b></div>
+    <div id="scan-message" hidden>
+      <svg class="icon"><use href="#i-scan"/></svg>
+      <h3 id="camera-status"></h3>
+      <p id="camera-note"></p>
+      <button class="primary" id="retry">重新開啟相機</button>
+    </div>
+    <div id="scan-options">
+      <p id="hint" role="status"></p>
+      <div class="scan-links">
+        <button id="album"><svg class="icon"><use href="#i-album"/></svg>相簿選圖</button>
+        <button id="sample"><svg class="icon"><use href="#i-game"/></svg>試玩體驗</button>
+      </div>
+      <input type="file" accept="image/*" id="upload" hidden>
+    </div>
+    <div id="sweep" tabindex="0" role="application" aria-label="滑過或點按動物，也可以按空白鍵或 Enter 逐一收集" hidden></div>
+    <div id="gesture" hidden><svg class="icon"><use href="#i-hand"/></svg><p>用手指滑過或點按，收集所有小圖</p></div>
+  </dialog>
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <button class="round" id="close" aria-label="關閉"><svg class="icon"><use href="#i-close"/></svg></button>
+    <div id="page"></div>
+  </dialog>
+  <div id="confetti" aria-hidden="true"></div>
+  <noscript>請開啟 JavaScript 來體驗海洋明星集章趣。</noscript>
+</body>
+</html>

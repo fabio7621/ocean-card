@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <title>小鯨魚木頭章</title>
+  <defs>
+    <linearGradient id="foot">
+      <stop stop-color="#173a79"/>
+      <stop offset=".2" stop-color="#2465b9"/>
+      <stop offset=".58" stop-color="#195497"/>
+      <stop offset="1" stop-color="#102c65"/>
+    </linearGradient>
+    <linearGradient id="wood">
+      <stop stop-color="#ad5025"/>
+      <stop offset=".14" stop-color="#eb873a"/>
+      <stop offset=".28" stop-color="#ffbf68"/>
+      <stop offset=".42" stop-color="#ffda98"/>
+      <stop offset=".75" stop-color="#ed9345"/>
+      <stop offset="1" stop-color="#bd5f26"/>
+    </linearGradient>
+    <linearGradient id="top" x2=".9" y2=".6">
+      <stop stop-color="#ffebbc"/>
+      <stop offset=".6" stop-color="#ffcf85"/>
+      <stop offset="1" stop-color="#e88c43"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".96" y2=".24">
+      <stop stop-color="#de6f0a"/>
+      <stop offset=".23" stop-color="#ffde28"/>
+      <stop offset=".36" stop-color="#ffef86"/>
+      <stop offset=".54" stop-color="#ffd72b"/>
+      <stop offset="1" stop-color="#f6870a"/>
+    </linearGradient>
+    <radialGradient id="body" cx=".37" cy=".22" r=".76">
+      <stop stop-color="#5dedef"/>
+      <stop offset=".35" stop-color="#21ccef"/>
+      <stop offset=".67" stop-color="#1384dc"/>
+      <stop offset=".87" stop-color="#1656be"/>
+      <stop offset="1" stop-color="#143e89"/>
+    </radialGradient>
+    <linearGradient id="throat" x2=".1" y2="1">
+      <stop stop-color="#fcffff"/>
+      <stop offset=".5" stop-color="#c3f5ff"/>
+      <stop offset="1" stop-color="#4facdf"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Lower rubber contact ellipse centered at (100, 204). -->
+    <path fill="url(#foot)" stroke="#112e64" stroke-width="3" d="M6 191H194V204A94 29 0 0 1 6 204Z"/>
+    <path fill="url(#wood)" stroke="#944a29" stroke-width="2.5" d="M5 164H195V190A95 30 0 0 1 5 190Z"/>
+    <g fill="none" stroke="#8c4018" stroke-width="1.8" opacity=".32">
+      <path d="M10 187C35 199 33 211 78 210S121 215 147 211M45 207C52 211 67 214 84 214M14 181Q36 195 50 196C86 198 111 210 165 198Q185 193 191 183"/>
+      <path d="M156 204Q178 199 185 190M179 199L166 205M131 204C112 209 140 213 156 205Q169 200 131 204ZM42 199L54 203"/>
+    </g>
+    <ellipse cx="100" cy="164" rx="95" ry="30" fill="url(#top)" stroke="#b86631" stroke-width="2.3"/>
+    <path d="M10 166C21 195 149 204 189 171" fill="none" stroke="#fff1c3" stroke-width="3"/>
+    <ellipse cx="106" cy="163" rx="66" ry="20" fill="#a5481c" opacity=".3"/>
+    <path fill="url(#gold)" stroke="#bd621d" stroke-width="2.5" d="M47 158C47 132 65 119 100 119S153 132 153 158C153 182 47 182 47 158Z"/>
+    <path fill="#fff4ad" d="M55 158Q57 144 68 142Q63 148 63 161Q55 162 55 158"/>
+    <path fill="url(#body)" stroke="#174385" stroke-width="3" d="M60 137C60 108 32 102 32 71C32 34 62 9 100 9S168 34 168 71C168 102 140 108 140 137C140 157 60 157 60 137Z"/>
+    <path fill="url(#gold)" stroke="#d27408" stroke-width="2.5" d="M60 125C77 136 121 137 140 125C148 124 150 134 140 139C121 149 79 149 60 139C50 134 52 124 60 125Z"/>
+    <path fill="url(#body)" stroke="#174385" stroke-width="2.5" d="M45 81C24 88 13 111 27 111Q48 110 55 98M155 81C176 88 187 111 173 111Q152 110 145 98"/>
+    <path fill="url(#throat)" d="M51 87C65 128 135 128 149 87Q137 78 100 79T51 87Z"/>
+    <path d="M88 80Q100 93 112 80" fill="none" stroke="#0e3269" stroke-width="4.5"/>
+    <g fill="#0e3269">
+      <ellipse cx="69" cy="67" rx="6.5" ry="8"/>
+      <ellipse cx="131" cy="67" rx="6.5" ry="8"/>
+    </g>
+    <g fill="#fff">
+      <circle cx="67" cy="64" r="2.5"/>
+      <circle cx="129" cy="64" r="2.5"/>
+      <path opacity=".85" d="M55 49C49 47 66 23 82 26C90 31 77 34 69 40Q59 51 55 49Z"/>
+      <ellipse cx="92" cy="24" rx="5" ry="3.5" opacity=".66"/>
+    </g>
+    <g fill="#ffaba3">
+      <ellipse cx="56" cy="78" rx="8" ry="4"/>
+      <ellipse cx="144" cy="78" rx="8" ry="4"/>
+    </g>
+  </g>
+</svg>
